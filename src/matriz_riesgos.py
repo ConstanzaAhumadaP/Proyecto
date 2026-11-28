@@ -1,4 +1,3 @@
-"""Bloque 32: riesgos del codigo actual y estado explicito de los controles."""
 try:  #como paquete: python3 -m src.matriz_riesgos
     from .configuracion import DOCS, guardar_json
 except ImportError:  #como script: python3 src/matriz_riesgos.py

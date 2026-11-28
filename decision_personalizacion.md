@@ -39,6 +39,17 @@ preguntas del método de decisión:
     analizar distintos operadores y grupos, pero no requiere mantener
     modelos diferentes para cada uno.
 
+### Matriz de puntaje
+
+| Criterio de decisión | Respuesta | Regla aplicada | RAG | PEFT | Fine-tuning completo |
+| :--- | :---: | :--- | :---: | :---: | :---: |
+| Información que cambia seguido | `True` | RAG +3 | +3 | 0 | 0 |
+| Problemas de formato o tono | `False` | PEFT +2, Fine-tuning +1 | 0 | 0 | 0 |
+| Dataset grande y de calidad | `False` | Fine-tuning +2, PEFT +1 | 0 | 0 | 0 |
+| Presupuesto limitado o necesidad de iterar rápido | `False` | RAG +2, PEFT +1 | 0 | 0 | 0 |
+| Necesidad de múltiples variantes | `False` | PEFT +2 | 0 | 0 | 0 |
+| **Total** | — | — | **3** | **0** | **0** |
+
 **Resultado de la evaluación:**
 
   Técnica                   Puntaje

@@ -19,3 +19,11 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Índices vectoriales persistidos (Chroma)
+.chroma/
+chroma_db/
+indice_gate2/
+
+# Datos reales o sensibles
+data/Enero.xlsx

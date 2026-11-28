@@ -1,0 +1,24 @@
+{"ts": "2026-11-22T23:57:22", "level": "INFO", "msg": "inicio_cadena", "trace_id": "trace-0305bfc5", "root_run_id": "01a20656-3370-73dd-8b4e-157619a57183"}
+{"ts": "2026-11-22T23:57:22", "level": "INFO", "msg": "retriever_start", "trace_id": "trace-0305bfc5", "run_id": "01a20656-3371-7044-a1cf-202f1c229ff7", "parent_run_id": "01a20656-3371-7044-a1cf-202d27c8d95b", "query_len": 61, "query_hash": "8ac6fe84878e", "meta_trace": "trace-0305bfc5"}
+{"ts": "2026-11-22T23:57:23", "level": "INFO", "msg": "retriever_end", "trace_id": "trace-0305bfc5", "n_documents": 3, "huellas_docs": ["6715185ac9f2", "9990eabf66c8", "e9ae0d71d1e0"], "ms": 1678}
+{"ts": "2026-11-22T23:57:23", "level": "INFO", "msg": "llm_start", "trace_id": "trace-0305bfc5", "run_id": "01a20656-3a03-720e-b88e-c685c50eba6e", "parent_run_id": "01a20656-3a01-7358-8cb2-27b5591551d4", "n_prompts": 1}
+{"ts": "2026-11-22T23:57:25", "level": "INFO", "msg": "llm_end", "trace_id": "trace-0305bfc5", "chars_respuesta": 416, "respuesta_hash": "5305f3733afb", "ms": 1821, "tokens_entrada": 300, "tokens_salida": 96, "tokens_total": 396}
+{"ts": "2026-11-22T23:57:25", "level": "INFO", "msg": "fin_cadena", "trace_id": "trace-0305bfc5", "ms_total": 3504}
+{"ts": "2026-11-22T23:57:25", "level": "INFO", "msg": "inicio_cadena", "trace_id": "trace-29ca7298", "root_run_id": "01a20656-413b-7007-8a42-7795f0fe5edf"}
+{"ts": "2026-11-22T23:57:25", "level": "INFO", "msg": "retriever_start", "trace_id": "trace-29ca7298", "run_id": "01a20656-413c-765e-bd1c-f5ce281cbef9", "parent_run_id": "01a20656-413b-7007-8a42-7798fcf9e1d1", "query_len": 35, "query_hash": "f2e2b1575b0c", "meta_trace": "trace-29ca7298"}
+{"ts": "2026-11-22T23:57:26", "level": "INFO", "msg": "retriever_end", "trace_id": "trace-29ca7298", "n_documents": 2, "huellas_docs": ["d1e8b889cdc3", "875fa879ef1c"], "ms": 424}
+{"ts": "2026-11-22T23:57:26", "level": "INFO", "msg": "llm_start", "trace_id": "trace-29ca7298", "run_id": "01a20656-42e9-77b2-927c-820aef6f5a57", "parent_run_id": "01a20656-42e7-7112-bf5a-f867d2cad6c6", "n_prompts": 1}
+{"ts": "2026-11-22T23:57:28", "level": "INFO", "msg": "llm_end", "trace_id": "trace-29ca7298", "chars_respuesta": 116, "respuesta_hash": "a36f9458a3d0", "ms": 1795, "tokens_entrada": 454, "tokens_salida": 23, "tokens_total": 477}
+{"ts": "2026-11-22T23:57:28", "level": "INFO", "msg": "fin_cadena", "trace_id": "trace-29ca7298", "ms_total": 2227}
+{"ts": "2026-11-22T23:59:47", "level": "INFO", "msg": "inicio_cadena", "trace_id": "trace-cc15ee65", "root_run_id": "01a20658-68e2-72ad-9d42-efdcd4a8d0ed"}
+{"ts": "2026-11-22T23:59:47", "level": "INFO", "msg": "retriever_start", "trace_id": "trace-cc15ee65", "run_id": "01a20658-68e3-723a-b4a1-220e7891fd8a", "parent_run_id": "01a20658-68e3-723a-b4a1-220c50aa22bc", "query_len": 61, "query_hash": "8ac6fe84878e", "meta_trace": "trace-cc15ee65"}
+{"ts": "2026-11-22T23:59:48", "level": "INFO", "msg": "retriever_end", "trace_id": "trace-cc15ee65", "n_documents": 3, "huellas_docs": ["6715185ac9f2", "9990eabf66c8", "e9ae0d71d1e0"], "ms": 1863}
+{"ts": "2026-11-22T23:59:48", "level": "INFO", "msg": "llm_start", "trace_id": "trace-cc15ee65", "run_id": "01a20658-702d-7398-bdbe-c8ab38a8599c", "parent_run_id": "01a20658-702c-72b1-bdf7-c0f1b13a62c8", "n_prompts": 1}
+{"ts": "2026-11-22T23:59:51", "level": "INFO", "msg": "llm_end", "trace_id": "trace-cc15ee65", "chars_respuesta": 430, "respuesta_hash": "698cfea516db", "ms": 2776, "tokens_entrada": 300, "tokens_salida": 95, "tokens_total": 395}
+{"ts": "2026-11-22T23:59:51", "level": "INFO", "msg": "fin_cadena", "trace_id": "trace-cc15ee65", "ms_total": 4644}
+{"ts": "2026-11-22T23:59:51", "level": "INFO", "msg": "inicio_cadena", "trace_id": "trace-c6a572eb", "root_run_id": "01a20658-7b18-75ab-8337-34a55b873183"}
+{"ts": "2026-11-22T23:59:51", "level": "INFO", "msg": "retriever_start", "trace_id": "trace-c6a572eb", "run_id": "01a20658-7b18-75ab-8337-34aa8b25df3e", "parent_run_id": "01a20658-7b18-75ab-8337-34a8c453a97e", "query_len": 35, "query_hash": "f2e2b1575b0c", "meta_trace": "trace-c6a572eb"}
+{"ts": "2026-11-22T23:59:52", "level": "INFO", "msg": "retriever_end", "trace_id": "trace-c6a572eb", "n_documents": 2, "huellas_docs": ["d1e8b889cdc3", "875fa879ef1c"], "ms": 704}
+{"ts": "2026-11-22T23:59:52", "level": "INFO", "msg": "llm_start", "trace_id": "trace-c6a572eb", "run_id": "01a20658-7dda-729a-a227-e3f8f92b361f", "parent_run_id": "01a20658-7dda-729a-a227-e3f63055f75f", "n_prompts": 1}
+{"ts": "2026-11-22T23:59:54", "level": "INFO", "msg": "llm_end", "trace_id": "trace-c6a572eb", "chars_respuesta": 102, "respuesta_hash": "57aa979b12b1", "ms": 2453, "tokens_entrada": 454, "tokens_salida": 20, "tokens_total": 474}
+{"ts": "2026-11-22T23:59:54", "level": "INFO", "msg": "fin_cadena", "trace_id": "trace-c6a572eb", "ms_total": 3161}
